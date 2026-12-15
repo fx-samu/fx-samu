@@ -1,5 +1,8 @@
 ## Hello world! 🌎
 
+![Profile Banner](./imgs/LaSerena.jpg)
+---
+
 This is the profile of _ƒx Samu_: _Ingeniero Civil en Computacion_ 💻️,
 
 - **My experience is mainly in the banking industry** 💎️, where I started as a Data Science/ Analyst BI, and had further experiences into project ownership and security analyst inside it.
