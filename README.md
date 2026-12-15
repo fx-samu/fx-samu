@@ -1,12 +1,14 @@
-## Hello world!
+## Hello world! 🌎
 
-This is the profile of _ƒx Samu_.
-I'm a _Ingeniero Civil en Computaicion_, my experience is mainly in the banking industry, where I started as a Data Science/ Analyst BI, and had further experiences into project ownership and security analyst inside it.
-My latest adventure was as a software architect and developer for a Mexican IT Services company, where i redesigned and optimized legacy systems to work within the edge paradigms in computing
+This is the profile of _ƒx Samu_. 
 
-I am looking further into developing my skills back in the Data Science, with a focus on AI/ML applying my latest college training on the matter.
+- I'm a _Ingeniero Civil en Computaicion_ 💻️, my experience is mainly in the banking industry 💎️, where I started as a Data Science/ Analyst BI, and had further experiences into project ownership and security analyst inside it.
 
-As for me, you can't go wrong talking with me about any topic, I am a polymath in general, although, we will have great connection if you like motorsports or challange me at chess!
+- My latest adventure was as a software architect and developer for a Mexican IT Services company, where i redesigned and optimized legacy systems to work within the edge paradigms in computing
+
+- I am looking further into developing my skills back in the Data Science, with a focus on AI/ML applying my latest college training on the matter.
+
+- As for me, you can't go wrong talking with me about any topic, I am a polymath in general, although, we will have great connection if you like motorsports or challange me at chess!
 
 <!--
 **fx-samu/fx-samu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
