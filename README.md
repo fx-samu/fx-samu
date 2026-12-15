@@ -6,10 +6,7 @@ My latest adventure was as a software architect and developer for a Mexican IT S
 
 I am looking further into developing my skills back in the Data Science, with a focus on AI/ML applying my latest college training on the matter.
 
-Fun facts:
-- Linux guy.
-- Loves motorsport
-- Tangananica > Tanganana
+As for me, you can't go wrong talking with me about any topic, I am a polymath in general, although, we will have great connection if you like motorsports or challange me at chess!
 
 <!--
 **fx-samu/fx-samu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
